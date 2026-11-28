@@ -1,4 +1,6 @@
-
+<div align="center">
+  <img src="./header.svg" alt="Kanishk Vadge - AI/ML Engineer, Software Developer" width="100%" />
+</div>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
